@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Cat Scammer — เกมทดสอบภูมิคุ้มกัน scammer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="sound-btn" id="btn-sound" aria-label="ปิดเสียง">🔊</button>
+
+<main>
+  <!-- Cover: your design, split into pieces that move -->
+  <section id="screen-cover" class="screen active" aria-label="หน้าปก Cat Scammer">
+    <div class="shot" id="cover-shot">
+      <img class="bg" data-asset="cover_base" alt="">
+    </div>
+  </section>
+
+  <!-- Intro: text types itself in -->
+  <section id="screen-intro" class="screen" aria-label="คำนำ">
+    <div class="shot" id="intro-shot">
+      <img class="bg" data-asset="intro_base" alt="">
+      <button class="skip-layer" id="intro-skip" aria-label="แสดงข้อความทั้งหมด"></button>
+    </div>
+  </section>
+
+  <!-- Quiz -->
+  <section id="screen-quiz" class="screen quiz-wrap" aria-live="polite">
+    <img class="quiz-logo tap" data-asset="cover_logo" alt="Cat Scammer">
+    <div class="card">
+      <div class="quiz-top">
+        <button class="back-btn" id="btn-back" aria-label="ย้อนกลับ">← ย้อนกลับ</button>
+        <span class="progress-label" id="progress-label">ข้อที่ 1 / 5</span>
+      </div>
+      <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="progress-track">
+        <div class="dots" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <div class="progress-fill" id="progress-fill"><img class="runner" data-asset="cover_cat_happy" alt=""></div>
+      </div>
+      <div class="question-body" id="question-body">
+        <span class="badge" id="q-badge"></span>
+        <h2 class="scenario" id="q-scenario"></h2>
+        <div class="options" id="q-options" role="group" aria-labelledby="q-scenario"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Result -->
+  <section id="screen-result" class="screen" aria-live="polite">
+    <div class="shot result-shot">
+      <img class="bg" id="img-result" alt="">
+
+      <div class="pos r-catbox" id="r-catbox">
+        <div class="r-cat tap" id="r-cat"><img id="r-cat-img" alt=""></div>
+      </div>
+
+      <div class="skill-layer" id="skill-layer">
+        <div class="pos" style="--x:85;--y:499;--w:301;--h:57">
+          <div class="g-pill"><div class="g-fill" id="fill-pct" style="background:var(--sky)"></div><span class="g-pct" id="pct-text">0%</span></div>
+        </div>
+        <div class="pos g-halo" style="--x:442;--y:580;--w:384;--h:58"><div class="g-pill"><div class="g-fill bar-fill" style="background:var(--lilac)"><svg class="g-star" viewBox="0 0 24 24"><path d="M12 1.8l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.6 5.7 21.2l1.5-7.1L1.8 9.2 9 8.4z" fill="#FFD43B" stroke="#E0A800" stroke-width="1"/></svg></div></div></div>
+        <div class="pos g-halo" style="--x:442;--y:721;--w:384;--h:58"><div class="g-pill"><div class="g-fill bar-fill" style="background:var(--lilac)"><svg class="g-star" viewBox="0 0 24 24"><path d="M12 1.8l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.6 5.7 21.2l1.5-7.1L1.8 9.2 9 8.4z" fill="#FFD43B" stroke="#E0A800" stroke-width="1"/></svg></div></div></div>
+        <div class="pos g-halo" style="--x:442;--y:866;--w:384;--h:58"><div class="g-pill"><div class="g-fill bar-fill" style="background:var(--lilac)"><svg class="g-star" viewBox="0 0 24 24"><path d="M12 1.8l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.6 5.7 21.2l1.5-7.1L1.8 9.2 9 8.4z" fill="#FFD43B" stroke="#E0A800" stroke-width="1"/></svg></div></div></div>
+      </div>
+
+      <div class="genius-layer" id="genius-layer" hidden>
+        <div class="pos g-box" style="--x:66;--y:378;--w:822;--h:81"><span class="g-name">แมวอัจฉริยะ 👑</span></div>
+        <svg class="pos g-spark" style="--x:128;--y:600;--w:46;--h:46" viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#FFD43B"/></svg>
+        <svg class="pos g-spark" style="--x:360;--y:640;--w:38;--h:38;animation-delay:-.6s" viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#F7A8C4"/></svg>
+        <svg class="pos g-spark" style="--x:140;--y:840;--w:34;--h:34;animation-delay:-1.1s" viewBox="0 0 24 24"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#B292FF"/></svg>
+        <div class="pos g-box g-round" style="--x:38;--y:1029;--w:882;--h:199"><p class="g-msg">คุณแน่มาก !!!!<br>สุดยอดไปเลย !!!</p></div>
+        <div class="pos g-box g-warnbox" style="--x:200;--y:1345;--w:567;--h:162"><p class="g-warn">เก่งระดับเทพ! รู้ทันทุกกลโกงจาก AI<br>อย่าลืมบอกต่อให้คนรอบตัว<br>รู้ทันมิจฉาชีพไปด้วยกันนะ</p></div>
+      </div>
+
+      <div class="pos result-btns" style="--x:110;--y:1556;--w:740;--h:96">
+        <button class="pill-btn" id="btn-restart">เล่นอีกครั้ง</button>
+        <button class="pill-btn" id="btn-save">เซฟรูปผลลัพธ์</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="paw-wipe" id="paw-wipe" aria-hidden="true"><div class="veil"></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
