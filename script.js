@@ -245,6 +245,51 @@ const quizData = [
       { text: "เชื่อรูปภาพนั้นทันทีและโกรธเพื่อนมาก", score: 0 },
       { text: "ยังไม่ปักใจเชื่อ เพราะภาพอาจถูกตัดต่อหรือสร้างด้วย AI และเดินไปถามความจริงจากเพื่อนตรงๆ", score: 2 }
     ]
+  },
+  {
+    category: "หมวดที่ 6: Deepfake Scam & Investment Fraud",
+    scenario: "คุณเลื่อนฟีดโซเชียลมีเดียแล้วเจอคลิปนักแสดงและผู้ประกาศข่าวชื่อดังพูดแนะนำแพลตฟอร์มเทรดคริปโตที่อ้างว่าให้ผลตอบแทนสูง พร้อมแปะลิงก์ให้กดสมัครและกรอกข้อมูลส่วนตัว แต่เมื่อสังเกตดีๆ จะพบว่าปากขยับไม่ค่อยตรงและบัญชีไม่ได้รับการยืนยัน คุณจะทำยังไง?",
+    options: [
+      { text: "กดลิงก์เข้าไปสมัครทดลองใช้ก่อน โดยยังไม่โอนเงิน เพื่อดูว่าระบบน่าเชื่อถือแค่ไหน", score: 0 },
+      { text: "ปิดโพสต์และค้นหาข้อมูลจากช่องทางอย่างเป็นทางการของคนดังคนนั้นหรือหน่วยงานที่เกี่ยวข้องโดยตรง เพราะคลิปอาจถูกตัดต่อหรือใช้ AI ปลอมแปลงขึ้นมา", score: 2 },
+      { text: "แชร์คลิปลงกลุ่มเพื่อนทันทีเพื่อเตือนหรือชวนกันดูว่าคนดังคนนี้กำลังทำอะไรอยู่", score: 1 }
+    ]
+  },
+  {
+    category: "หมวดที่ 7: SMS Phishing (Smishing)",
+    scenario: "คุณได้รับข้อความจากบุคคลที่ไม่รู้จักผ่านทางโทรศัพท์ โดยแจ้งว่าคุณเป็นผู้โชคดีได้รับรางวัลใหญ่จากโครงการหนึ่ง พร้อมขอให้กดลิงก์เพื่อกรอกข้อมูลส่วนตัวและยืนยันสิทธิ์ คุณควรทำอย่างไร?",
+    options: [
+      { text: "กดลิงก์และกรอกข้อมูลทันที เพราะกลัวว่าจะพลาดโอกาสได้รับรางวัล", score: 0 },
+      { text: "ไม่กดลิงก์ ไม่ให้ข้อมูลส่วนตัว และตรวจสอบข้อมูลจากเว็บไซต์หรือช่องทางทางการของโครงการก่อน", score: 2 },
+      { text: "ตอบกลับไปเพื่อสอบถามรายละเอียดเพิ่มเติม และส่งเบอร์โทรศัพท์ให้ผู้ส่งตรวจสอบสิทธิ์", score: 1 }
+    ]
+  },
+  {
+    category: "หมวดที่ 8: AI & Personal Data Privacy",
+    scenario: "การอัปโหลดรูปตัวเองเข้า AI เพื่อตัดต่อให้อยู่ในชุดนิสิต/นักศึกษา เพื่อสร้างแรงบันดาลใจในการเข้ามหาวิทยาลัย คุณคิดว่าอย่างไร?",
+    options: [
+      { text: "เป็นเรื่องปกติมากเวอร์ เป็นการสร้างแรงบันดาลใจให้ตัวเอง และช่วยเพิ่มไฟในการสอบเข้ามหาวิทยาลัย #swudiwaa", score: 0 },
+      { text: "เป็นเรื่องที่ทำได้ แต่น่ากลัวแอบน้า เพราะเป็นการนำรูปภาพส่วนตัวเข้าสู่ระบบ AI", score: 2 },
+      { text: "แปลกๆ ไปหน่อย ตั้งใจอ่านหนังสือให้ได้มาเป็นนิสิต/นักศึกษาจริงๆ เลยดีกว่า", score: 1 }
+    ]
+  },
+  {
+    category: "หมวดที่ 9: Deepfake & Cyberbullying",
+    scenario: "คุณกำลังใช้งานโซเชียลมีเดียและพบคลิปวิดีโอที่ใช้ AI สร้าง Deepfake โดยนำใบหน้าของเพื่อนมาใส่ในเหตุการณ์ที่ไม่เหมาะสม คลิปดังกล่าวกำลังได้รับความสนใจและมีผู้คนเข้ามาแสดงความคิดเห็นเป็นจำนวนมาก เพื่อนหลายคนเริ่มส่งคลิปต่อกันในกลุ่มแชต และบางคนมองว่าเป็นเรื่องตลก แต่คุณทราบดีว่าคลิปดังกล่าวไม่ใช่เหตุการณ์จริง และอาจส่งผลกระทบต่อชื่อเสียง ความรู้สึก และความสัมพันธ์ของเพื่อน คุณจะตัดสินใจอย่างไร?",
+    options: [
+      { text: "ส่งคลิปให้เพื่อนสนิทดูเพื่อสอบถามความคิดเห็นก่อน เพราะต้องการตรวจสอบว่าคลิปดังกล่าวเป็นเรื่องจริงหรือไม่", score: 0 },
+      { text: "แสดงความคิดเห็นใต้คลิปเพื่อชี้แจงว่าเป็นภาพที่สร้างจาก AI แม้จะยังไม่ทราบว่าใครเป็นผู้สร้างคลิป", score: 1 },
+      { text: "ไม่ส่งต่อหรือเผยแพร่คลิปเพิ่มเติม เก็บหลักฐานที่จำเป็น และแจ้งแพลตฟอร์มหรือผู้เกี่ยวข้องเพื่อรายงานเนื้อหาที่ละเมิดสิทธิของเพื่อน", score: 2 }
+    ]
+  },
+  {
+    category: "หมวดที่ 10: AI Hallucination & Health Info",
+    scenario: "คุณมีอาการป่วยเล็กน้อยจึงลองถาม AI ว่าอาการดังกล่าวเกิดจากอะไร AI ตอบกลับมาพร้อมระบุชื่อโรค สาเหตุ และวิธีรักษาและชื่อยารักษาโรคอย่างละเอียด แต่ไม่ได้แสดงแหล่งอ้างอิงที่น่าเชื่อถือ คุณจะทำอย่างไร?",
+    options: [
+      { text: "เชื่อคำตอบของ AI เพราะอธิบายได้ละเอียดและมีความเป็นไปได้", score: 0 },
+      { text: "นำข้อมูลจาก AI ไปตรวจสอบกับแหล่งข้อมูลทางการแพทย์ที่น่าเชื่อถือก่อนนำไปใช้", score: 2 },
+      { text: "ถาม AI ซ้ำหลาย ๆ ครั้ง หากได้คำตอบเหมือนเดิมก็แสดงว่าข้อมูลจาก AI ถูกต้อง", score: 1 }
+    ]
   }
 ];
 
@@ -299,8 +344,14 @@ const posStyle = ([x, y, w, h]) => `--x:${x};--y:${y};--w:${w};--h:${h}`;
   add("star", "cover-star");
   add("paw_yellow", "paw-yellow");
   [["cat_police", "cat-police"], ["cat_happy", "cat-happy"], ["cat_dizzy", "cat-dizzy"]].forEach(([k, c]) => {
-    const cat = add(k, c + " tap");
-    cat.addEventListener("click", () => poke(cat));
+    // outer box keeps the entrance + idle animation; the tap bounce runs on the picture inside,
+    // so tapping never restarts the entrance (which used to make the cat vanish for a moment)
+    const box = document.createElement("div");
+    box.className = `pos in ${c} tap`;
+    box.setAttribute("style", posStyle(L[k]));
+    box.innerHTML = `<img class="piece fill" src="${ASSETS["cover_" + k]}" alt="">`;
+    shot.appendChild(box);
+    box.addEventListener("click", () => poke(box.firstElementChild, box));
   });
   const start = document.createElement("button");
   start.id = "btn-start";
@@ -316,10 +367,31 @@ const posStyle = ([x, y, w, h]) => `--x:${x};--y:${y};--w:${w};--h:${h}`;
   shot.appendChild(hint);
 })();
 
-function poke(el) {
-  el.classList.remove("boing"); void el.offsetWidth; el.classList.add("boing");
+/* Tap bounce: starts from wherever the picture is right now, so repeated taps flow smoothly */
+function poke(el, bubbleHost) {
   sfx.meow();
-  setTimeout(() => el.classList.remove("boing"), 650);
+  if (reduceMotion()) return;
+  const from = getComputedStyle(el).transform;
+  el.getAnimations().forEach(a => { if (a.id === "boing") a.cancel(); });
+  const anim = el.animate([
+    { transform: from === "none" ? "translateY(0) scale(1, 1)" : from },
+    { transform: "translateY(3%) scale(1.1, 0.9)", offset: 0.18 },
+    { transform: "translateY(-14%) scale(0.95, 1.07)", offset: 0.45 },
+    { transform: "translateY(0) scale(1.04, 0.96)", offset: 0.68 },
+    { transform: "translateY(-2%) scale(0.99, 1.01)", offset: 0.84 },
+    { transform: "translateY(0) scale(1, 1)" }
+  ], { duration: 750, easing: "cubic-bezier(0.33, 1, 0.68, 1)" });
+  anim.id = "boing";
+  if (bubbleHost) meowBubble(bubbleHost);
+}
+
+function meowBubble(host) {
+  const b = document.createElement("span");
+  b.className = "meow-bubble";
+  b.textContent = ["เมี้ยว~", "เมี๊ยว!", "เมี้ยวว", "♡"][Math.floor(Math.random() * 4)];
+  b.style.left = `${45 + Math.random() * 25}%`;
+  host.appendChild(b);
+  b.addEventListener("animationend", () => b.remove());
 }
 
 /* ---------- Intro: type the text in band by band ---------- */
@@ -397,6 +469,7 @@ function goTo(name, after) {
 }
 
 /* ---------- Quiz ---------- */
+document.querySelector(".dots").innerHTML = "<span></span>".repeat(quizData.length - 1);
 function renderQuestion(direction = "right") {
   const q = quizData[state.current];
   const total = quizData.length;
@@ -493,7 +566,7 @@ function showResult() {
     const old = $("r-cat"), cat = old.cloneNode(false);
     cat.className = `r-cat tap mood-${tier.mood}`;
     cat.innerHTML = `<img src="${ASSETS[tier.screen + "_cat"]}" alt="">` + moodExtras(tier);
-    cat.addEventListener("click", () => { poke(cat.firstElementChild); });
+    cat.addEventListener("click", () => { poke(cat.firstElementChild, cat); });
     old.replaceWith(cat);
 
     const layer = $("genius-layer");
